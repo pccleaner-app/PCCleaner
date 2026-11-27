@@ -2,7 +2,7 @@ import { tx } from '../core/text/format'
 import { findUpdate, type AvailableUpdate } from '../platform/desktop'
 import type { UiActions } from './UiActions'
 
-const RELEASES = 'https://github.com/pc-cleaner-banzamel/PCCleaner/releases/latest'
+const RELEASES = 'https://github.com/pccleaner-app/PCCleaner/releases/latest'
 
 /** One request to GitHub Releases at start (no data about the computer); off with --no-update-check. */
 export class UpdateService {

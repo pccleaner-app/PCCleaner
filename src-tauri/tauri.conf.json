@@ -33,7 +33,7 @@
     "active": true,
     "targets": ["nsis"],
     "publisher": "Banzamel",
-    "homepage": "https://github.com/pc-cleaner-banzamel/PCCleaner",
+    "homepage": "https://github.com/pccleaner-app/PCCleaner",
     "copyright": "MIT License",
     "shortDescription": "PC Cleaner",
     "longDescription": "Smart Windows cleanup with a local AI assistant.",
@@ -53,7 +53,7 @@
   "plugins": {
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDAxNkE4RTM4NTc4NEEyQjgKUldTNG9vUlhPSTVxQWZXZGJUdkwremFhenVIcDdoVWdrUUZqQ3FYZ2ppU2dPbnlJVnB5emVaMXYK",
-      "endpoints": ["https://github.com/pc-cleaner-banzamel/PCCleaner/releases/latest/download/latest.json"],
+      "endpoints": ["https://github.com/pccleaner-app/PCCleaner/releases/latest/download/latest.json"],
       "windows": { "installMode": "passive" }
     }
   }
