@@ -101,7 +101,7 @@ jobs:
             version   = "$v"
             notes     = $notes
             pub_date  = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
-            platforms = @{ 'windows-x86_64' = @{ signature = $sig; url = "https://github.com/Banzamel/PCCleaner/releases/download/v$v/PCCleaner-Setup-$v.exe" } }
+            platforms = @{ 'windows-x86_64' = @{ signature = $sig; url = "https://github.com/pc-cleaner-banzamel/PCCleaner/releases/download/v$v/PCCleaner-Setup-$v.exe" } }
           }
           [IO.File]::WriteAllText("$pwd\dist\latest.json", ($latest | ConvertTo-Json -Depth 5))
           Get-ChildItem dist | ForEach-Object { "{0}  {1:N0} KB" -f $_.Name, ($_.Length / 1KB) }

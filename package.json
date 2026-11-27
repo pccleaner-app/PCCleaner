@@ -6,10 +6,10 @@
   "type": "module",
   "author": "Rafał Polak (Banzamel)",
   "license": "MIT",
-  "homepage": "https://github.com/Banzamel/PCCleaner#readme",
+  "homepage": "https://github.com/pc-cleaner-banzamel/PCCleaner#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Banzamel/PCCleaner.git"
+    "url": "https://github.com/pc-cleaner-banzamel/PCCleaner.git"
   },
   "private": true,
   "scripts": {

@@ -78,7 +78,7 @@ GitHub and the model from the Ollama library), which runs only when you click **
 
 ### Installer (recommended)
 
-1. Download `PCCleaner-Setup-<version>.exe` from [Releases](https://github.com/Banzamel/PCCleaner/releases).
+1. Download `PCCleaner-Setup-<version>.exe` from [Releases](https://github.com/pc-cleaner-banzamel/PCCleaner/releases).
 2. Run it. It installs for your account into `C:\Banzamel\PCCleaner` on the system drive (no admin rights needed for
    the installation; an update of the PowerShell version stays in its old folder) and lets you choose the language.
    It adds *PC Cleaner* and *PC Cleaner (preview)* to the Start menu.

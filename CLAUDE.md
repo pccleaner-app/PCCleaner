@@ -2,7 +2,7 @@
 
 Windows 10/11 cleanup program: Tauri 2 (Rust) + React 19 + TypeScript (Vite). It scans, shows a plan with
 sizes and cleans only after confirmation; an optional local AI assistant (Ollama) explains items.
-Public repository `github.com/Banzamel/PCCleaner` - it knows nothing about any website or private registry.
+Public repository `github.com/pc-cleaner-banzamel/PCCleaner` - it knows nothing about any website or private registry.
 
 ## Code structure
 
