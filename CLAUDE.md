@@ -70,3 +70,5 @@ setup/update and the Start menu/desktop shortcuts. Default install folder `<syst
 
 Version source: `package.json` (`tauri.conf.json` reads it). Update `CHANGELOG.md`, then tag `v<version>`;
 the workflow checks that the tag matches and publishes the setup and `latest.json` (the signature is inside it; no `.sig`, no portable zip).
+A push to `main` (or a PR, or a manual run) runs the tests and builds an unsigned installer as a run artifact only —
+no release, installed copies see nothing. Only a `v*` tag signs the setup and publishes a GitHub release.

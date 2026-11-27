@@ -279,6 +279,17 @@ git push origin main --tags
 The workflow fails if the tag does not match `package.json`. It publishes `PCCleaner-Setup-<version>.exe`
 and `latest.json` (for the updater, with the signature inside).
 
+What the workflow does depends on what triggered it:
+
+| Trigger | Tests | Installer | Signed for the updater | GitHub release |
+|---|---|---|---|---|
+| push to `main`, pull request, manual run (*Actions → Build and release → Run workflow*) | yes | yes, as a run artifact only | no | no |
+| tag `v<version>` | yes | yes | yes | yes, with `latest.json` and notes from `CHANGELOG.md` |
+
+A push to `main` only checks that the program builds; the installer can be downloaded from the run's *Artifacts*,
+and installed copies see nothing. Users get a new version only after a tag: the release also fails if
+`CHANGELOG.md` has no section for that version.
+
 ## License
 
 [MIT](LICENSE)
